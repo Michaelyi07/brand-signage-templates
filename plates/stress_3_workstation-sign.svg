@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 90 54" width="90" height="54" role="img" aria-label="workstation sign W-999">
+  <title>Workstation sign W-999</title>
+  <rect x="1" y="1" width="88" height="52" fill="#ffffff" stroke="#111111" stroke-width="1.5"/>
+  <text x="8" y="18" font-family="sans-serif" font-size="10" font-weight="700" fill="#111111">W-999</text>
+  <text id="company-name" x="45" y="40" font-family="sans-serif" font-size="7.40" fill="#111111" text-anchor="middle">甲乙丙丁戊己庚辛壬癸甲乙丙丁戊己庚辛壬癸</text>
+  <!-- min stroke widths: 50mm/1.0mm, 100mm/2.0mm, 200mm/4.0mm -->
+</svg>

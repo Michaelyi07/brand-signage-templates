@@ -1,0 +1,25 @@
+id,file,label_en,label_zh,treatment,gb_ref
+01,male-restroom.svg,Men's restroom,male restroom,national_standard,GB/T 10001.1
+02,female-restroom.svg,Women's restroom,female restroom,national_standard,GB/T 10001.1
+03,accessible-restroom.svg,Accessible restroom,accessible restroom,national_standard,GB/T 10001.1
+04,nursing-room.svg,Nursing room,nursing room,national_standard,GB/T 10001.9
+05,elevator.svg,Elevator,elevator,national_standard,GB/T 10001.1
+06,stairs.svg,Stairs,stairs,national_standard,GB/T 10001.1
+07,reception.svg,Reception,reception/information,national_standard,GB/T 10001.1
+08,meeting-room.svg,Meeting room,meeting room,national_standard,GB/T 10001.1
+09,phone-booth.svg,Phone booth,public telephone,national_standard,GB/T 10001.1
+10,pantry.svg,Pantry,pantry/water boiling room,national_standard,GB/T 10001.1
+11,print-area.svg,Print area,printing,national_standard,GB/T 10001.1
+12,lockers.svg,Lockers,lockers,national_standard,GB/T 10001.1
+13,lounge.svg,Lounge,lounge/waiting room,national_standard,GB/T 10001.1
+14,demo-hall.svg,Demo hall,demo hall,relined,-
+15,event-area.svg,Event area,event area,relined,-
+16,wifi.svg,Wi-Fi,wireless LAN,national_standard,GB/T 10001.1
+17,water-point.svg,Water point,drinking water,national_standard,GB/T 10001.1
+18,waste-sorting.svg,Waste sorting,waste sorting,national_standard,GB/T 10001.1
+19,no-smoking.svg,No smoking,no smoking,national_standard,GB/T 10001.1
+20,parking.svg,Parking,parking,national_standard,GB/T 10001.1
+21,bicycle-parking.svg,Non-motorized parking,bicycle parking,relined,-
+22,parcel-pickup.svg,Parcel pickup/drop-off,parcel pickup,relined,-
+23,visitor-registration.svg,Visitor registration,visitor registration,relined,-
+24,accessible-route.svg,Accessible route,accessible route,national_standard,GB/T 10001.9

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" role="img" aria-label="stairs">
+  <title>stairs</title>
+  <!-- treatment: national_standard | ref: GB/T 10001.1 (stairs) -->
+  <rect x="1" y="1" width="98" height="98" fill="none" stroke="#111111" stroke-width="2"/>
+  <path d="M 18 78 L 34 78 L 34 62 L 50 62 L 50 46 L 66 46 L 66 30 L 82 30" fill="none" stroke="#111111" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

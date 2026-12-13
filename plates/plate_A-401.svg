@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 100" width="200" height="100" role="img" aria-label="door sign A-401">
+  <title>Door sign A-401</title>
+  <rect x="1" y="1" width="198" height="98" fill="#ffffff" stroke="#111111" stroke-width="2"/>
+  <text x="10" y="26" font-family="sans-serif" font-size="14" font-weight="700" fill="#111111">A-401</text>
+  <g id="pictogram-area"><g data-pictogram="wifi" transform="translate(152 58) scale(0.34)"><path d="M 26 46 C 38 36 62 36 74 46" fill="none" stroke="#111111" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 34 56 C 42 49 58 49 66 56" fill="none" stroke="#111111" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="50" cy="68" r="6" fill="#111111"/></g></g>
+  <text id="company-name" x="100" y="66" font-family="sans-serif" font-size="7.39" fill="#111111" text-anchor="middle">Greenfield Environmental Engineering Co., Ltd.</text>
+  <!-- min stroke widths: 50mm/1.0mm, 100mm/2.0mm, 200mm/4.0mm -->
+</svg>

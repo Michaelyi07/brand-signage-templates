@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" role="img" aria-label="lockers">
+  <title>lockers</title>
+  <!-- treatment: national_standard | ref: GB/T 10001.1 (lockers) -->
+  <rect x="1" y="1" width="98" height="98" fill="none" stroke="#111111" stroke-width="2"/>
+  <rect x="24" y="26" width="52" height="48" rx="2" fill="none" stroke="#111111" stroke-width="4"/>
+  <path d="M 50 26 L 50 74" fill="none" stroke="#111111" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 24 50 L 76 50" fill="none" stroke="#111111" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 38 38 L 42 42 M 62 62 L 66 66" fill="none" stroke="#111111" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

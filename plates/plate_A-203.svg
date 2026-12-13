@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 100" width="200" height="100" role="img" aria-label="door sign A-203">
+  <title>Door sign A-203</title>
+  <rect x="1" y="1" width="198" height="98" fill="#ffffff" stroke="#111111" stroke-width="2"/>
+  <text x="10" y="26" font-family="sans-serif" font-size="14" font-weight="700" fill="#111111">A-203</text>
+  <g id="pictogram-area"><g data-pictogram="lockers" transform="translate(152 58) scale(0.34)"><rect x="24" y="26" width="52" height="48" rx="2" fill="none" stroke="#111111" stroke-width="4"/>
+  <path d="M 50 26 L 50 74" fill="none" stroke="#111111" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 24 50 L 76 50" fill="none" stroke="#111111" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 38 38 L 42 42 M 62 62 L 66 66" fill="none" stroke="#111111" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+  <text id="company-name" x="100" y="66" font-family="sans-serif" font-size="6.54" fill="#111111" text-anchor="middle">South Bay New Materials Research Institute Co., Ltd.</text>
+  <!-- min stroke widths: 50mm/1.0mm, 100mm/2.0mm, 200mm/4.0mm -->
+</svg>

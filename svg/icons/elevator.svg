@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" role="img" aria-label="elevator">
+  <title>elevator</title>
+  <!-- treatment: national_standard | ref: GB/T 10001.1 (elevator) -->
+  <rect x="1" y="1" width="98" height="98" fill="none" stroke="#111111" stroke-width="2"/>
+  <rect x="22" y="30" width="56" height="46" rx="2" fill="none" stroke="#111111" stroke-width="4"/>
+  <path d="M 38 44 L 38 62 L 34 62 L 40 68 L 46 62 L 42 62 L 42 44 Z" fill="none" stroke="#111111" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 62 62 L 62 44 L 58 44 L 64 38 L 70 44 L 66 44 L 66 62 Z" fill="none" stroke="#111111" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" role="img" aria-label="lounge">
+  <title>lounge</title>
+  <!-- treatment: national_standard | ref: GB/T 10001.1 (lounge/waiting room) -->
+  <rect x="1" y="1" width="98" height="98" fill="none" stroke="#111111" stroke-width="2"/>
+  <rect x="20" y="48" width="60" height="22" rx="4" fill="none" stroke="#111111" stroke-width="4"/>
+  <rect x="20" y="40" width="12" height="10" rx="3" fill="none" stroke="#111111" stroke-width="4"/>
+  <rect x="68" y="40" width="12" height="10" rx="3" fill="none" stroke="#111111" stroke-width="4"/>
+  <path d="M 26 70 L 26 78 M 74 70 L 74 78" fill="none" stroke="#111111" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

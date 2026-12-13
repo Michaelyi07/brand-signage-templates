@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" role="img" aria-label="accessible-route">
+  <title>accessible-route</title>
+  <!-- treatment: national_standard | ref: GB/T 10001.9 (accessible route) -->
+  <rect x="1" y="1" width="98" height="98" fill="none" stroke="#111111" stroke-width="2"/>
+  <circle cx="45.8" cy="19.0" r="6.3" fill="#111111"/>
+  <path d="M 45.8 28.0 L 56.6 35.2 L 56.6 42.4 L 47.6 42.4" fill="none" stroke="#111111" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 45.8 28.0 L 45.8 47.8 L 56.6 47.8" fill="none" stroke="#111111" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="40.4" cy="58.6" r="14.4" fill="none" stroke="#111111" stroke-width="4"/>
+  <path d="M 40.4 38.8 L 40.4 44.2 L 54.8 60.4" fill="none" stroke="#111111" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 66 62 L 82 62 L 74 54 M 82 62 L 74 70" fill="none" stroke="#111111" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

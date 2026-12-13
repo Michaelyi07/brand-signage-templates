@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" role="img" aria-label="phone-booth">
+  <title>phone-booth</title>
+  <!-- treatment: national_standard | ref: GB/T 10001.1 (public telephone) -->
+  <rect x="1" y="1" width="98" height="98" fill="none" stroke="#111111" stroke-width="2"/>
+  <rect x="26" y="24" width="48" height="52" rx="2" fill="none" stroke="#111111" stroke-width="4"/>
+  <path d="M 36 44 C 36 36 64 36 64 44 L 60 52 L 52 48 C 46 52 46 56 50 62 L 44 68 C 36 62 34 52 36 44" fill="none" stroke="#111111" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
